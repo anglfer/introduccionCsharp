@@ -1,0 +1,39 @@
+﻿@{
+    ViewBag.Title = "Suma";
+}
+
+<h2>Suma</h2>
+
+<div class="container">
+    <div class="row">
+        <div class="col-lg-6">
+            <form action="/" method="post">
+                <label for="Num1">Numero 1:</label>
+                <input type="text" id="Num1" name="x" />
+
+                <br />
+
+                <label for="Num2">Numero 2:</label>
+                <input type="text" id="Num2" name="y" />
+
+                <br />
+
+                <label for="r1">Suma:</label>
+                <input type="radio" id="r1" name="operacion" value="Suma" />
+
+                <label for="r2">Resta:</label>
+                <input type="radio" id="r2" name="operacion" value="Resta" />
+
+                <br />
+
+                <input type="submit" value="Enviar" />
+            </form>
+        </div>
+
+        <div class="col-lg-6">
+            <br />
+            <h1>El resultado es:</h1>
+            <h2>@ViewBag.Res</h2>
+        </div>
+    </div>
+</div>
